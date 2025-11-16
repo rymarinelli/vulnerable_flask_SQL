@@ -119,4 +119,4 @@ def login():
     return render_template_string(LOGIN_HTML, user=user)
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(debug=False)
